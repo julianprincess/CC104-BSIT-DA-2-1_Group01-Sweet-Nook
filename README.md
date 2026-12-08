@@ -228,23 +228,35 @@ This section presents screenshots of the actual Sweet Nook game. The screenshots
 
       B. Character Selection Screen
 <img width="580" height="299" alt="image" src="https://github.com/user-attachments/assets/91d30670-66fd-448f-98fc-e543e7f6e49e" />
-        The screen where the player customizes the baker's appearance
+       
+		
+		The screen where the player customizes the baker's appearance
 
       C. Main Gameplay Screen
 <img width="576" height="294" alt="image" src="https://github.com/user-attachments/assets/8806727f-736b-4049-b603-72edb2c8739a" />
-       The bakery screen showing customers, cake orders, and game information.
+    
+	   
+	   The bakery screen showing customers, cake orders, and game information.
       
   <img width="538" height="277" alt="image" src="https://github.com/user-attachments/assets/e14ceee2-22eb-48f2-acac-0d8afb33a3f0" />
-       The bakery screen showing game level up.
+   
+	   
+	   The bakery screen showing game level up.
 
 	    D. Game Over Screen
  <img width="568" height="293" alt="image" src="https://github.com/user-attachments/assets/90d4de89-8ac7-4536-97c7-2e22b8b7d145" />
-      The screen showing the result after the game ends.
+    
+	  
+	  The screen showing the result after the game ends.
 
       E. Accessory Shop
 <img width="537" height="275" alt="image" src="https://github.com/user-attachments/assets/5d69c9b1-e458-4cdf-b016-cfe0a8bcccff" />
-      The shop screen where the player can view, purchase, and equip accessories.
+  
+	  
+	  The shop screen where the player can view, purchase, and equip accessories.
       
 <img width="498" height="252" alt="image" src="https://github.com/user-attachments/assets/2cce6264-f6f7-43dd-ae64-2e8dc9c2d976" />
-      The baker’s appearance after eqippping the purchased accessories
+  
+	  
+	  The baker’s appearance after eqippping the purchased accessories
 
