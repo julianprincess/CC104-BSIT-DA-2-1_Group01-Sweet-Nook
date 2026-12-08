@@ -227,24 +227,24 @@ This section presents screenshots of the actual Sweet Nook game. The screenshots
 		  	The opening screen where the player can begin the game
 
       B. Character Selection Screen
-      <img width="905" height="467" alt="image" src="https://github.com/user-attachments/assets/e5d2f713-deb8-495b-bedb-de008a6fdcb5" />
+<img width="580" height="299" alt="image" src="https://github.com/user-attachments/assets/91d30670-66fd-448f-98fc-e543e7f6e49e" />
         The screen where the player customizes the baker's appearance
 
       C. Main Gameplay Screen
-      <img width="899" height="459" alt="image" src="https://github.com/user-attachments/assets/8995565a-2106-427c-a5b9-6c388adb5e40" />
+<img width="576" height="294" alt="image" src="https://github.com/user-attachments/assets/8806727f-736b-4049-b603-72edb2c8739a" />
        The bakery screen showing customers, cake orders, and game information.
       
-      <img width="841" height="432" alt="image" src="https://github.com/user-attachments/assets/57b122ed-62e0-492f-906c-0e4b140a457e" />
+  <img width="538" height="277" alt="image" src="https://github.com/user-attachments/assets/e14ceee2-22eb-48f2-acac-0d8afb33a3f0" />
        The bakery screen showing game level up.
 
 	    D. Game Over Screen
-      <img width="887" height="457" alt="image" src="https://github.com/user-attachments/assets/0f233941-4745-4daa-b50e-de84b40bf63d" 
+ <img width="568" height="293" alt="image" src="https://github.com/user-attachments/assets/90d4de89-8ac7-4536-97c7-2e22b8b7d145" />
       The screen showing the result after the game ends.
 
       E. Accessory Shop
-      <img width="839" height="430" alt="image" src="https://github.com/user-attachments/assets/85d71a92-f53b-4bb9-82c0-cf8c7d3730c2" />
+<img width="537" height="275" alt="image" src="https://github.com/user-attachments/assets/5d69c9b1-e458-4cdf-b016-cfe0a8bcccff" />
       The shop screen where the player can view, purchase, and equip accessories.
       
-      <img width="777" height="394" alt="image" src="https://github.com/user-attachments/assets/14d55464-36e5-4632-90b5-a05c723836d7" />
+<img width="498" height="252" alt="image" src="https://github.com/user-attachments/assets/2cce6264-f6f7-43dd-ae64-2e8dc9c2d976" />
       The baker’s appearance after eqippping the purchased accessories
 
